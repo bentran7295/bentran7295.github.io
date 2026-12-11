@@ -1,10 +1,10 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261212_2",
-  "file": "MuseVideoStudio_261212_2.exe",
-  "url": "https://drive.google.com/file/d/1Gl31gFkROdcwlDs5fHtULoNUJzaCox3y/view?usp=sharing",
-  "sha256": "fe87bfd003579b41b3d97f320914d07c2aa3cd99e905fa33ba12019580343a9d",
-  "size": 102665102,
+  "version": "261212_3",
+  "file": "MuseVideoStudio_261212_3.exe",
+  "url": "https://drive.google.com/file/d/1Cq-hjSgKn2y15xs9zS6MLUrr5QVC6mqH/view?usp=sharing",
+  "sha256": "77006d7110cdf4af4404f99a1db748ed45f8fa6cd91ab8cf28f5e98defd24cc7",
+  "size": 102664808,
   "published": "2026-12-12",
   "notes": [
     "Màn hình chờ có logo khi mở app",
@@ -17,12 +17,5 @@
       "label": "fastmiu (WireGuard)",
       "url": "https://fastaivn.com/config/fastmiu.conf"
     }
-  ],
-  "pending": {
-    "version": "261212_3",
-    "file": "MuseVideoStudio_261212_3.exe",
-    "sha256": "77006d7110cdf4af4404f99a1db748ed45f8fa6cd91ab8cf28f5e98defd24cc7",
-    "size": 102664808,
-    "built": "2026-12-12 01:31"
-  }
+  ]
 }
