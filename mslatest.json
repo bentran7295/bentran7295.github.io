@@ -3,8 +3,8 @@
   "version": "261212_1",
   "file": "MuseVideoStudio_261212_1.exe",
   "url": "",
-  "sha256": "50dd0b47538d26b3af2b91598cce2e90d809fbde446ffacbb6cd869abc857722",
-  "size": 102664918,
+  "sha256": "47f2156b418cb6b5995b019fdce49278a016ece238db1d4ff806b23cf8809b92",
+  "size": 102664150,
   "published": "2026-12-12",
   "notes": [],
   "proxies": [
@@ -13,5 +13,12 @@
       "label": "fastmiu (WireGuard)",
       "url": "https://fastaivn.com/config/fastmiu.conf"
     }
-  ]
+  ],
+  "pending": {
+    "version": "261212_1",
+    "file": "MuseVideoStudio_261212_1.exe",
+    "sha256": "47f2156b418cb6b5995b019fdce49278a016ece238db1d4ff806b23cf8809b92",
+    "size": 102664150,
+    "built": "2026-12-12 01:19"
+  }
 }
