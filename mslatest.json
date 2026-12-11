@@ -1,15 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261212_3",
-  "file": "MuseVideoStudio_261212_3.exe",
-  "url": "https://drive.google.com/file/d/1Cq-hjSgKn2y15xs9zS6MLUrr5QVC6mqH/view?usp=sharing",
-  "sha256": "77006d7110cdf4af4404f99a1db748ed45f8fa6cd91ab8cf28f5e98defd24cc7",
-  "size": 102664808,
+  "version": "261212_4",
+  "file": "MuseVideoStudio_261212_4.exe",
+  "url": "https://drive.google.com/file/d/1-03nRFlA0v-PVq-g659tHKsfasV1WjWS/view?usp=sharing",
+  "sha256": "d3830d2357130b90fb7ea9c99557182a1aefe112239630b61f6adfa885dc2f79",
+  "size": 102676686,
   "published": "2026-12-12",
   "notes": [
-    "Màn hình chờ có logo khi mở app",
-    "Tự cập nhật bản mới ngay trong app (nút phiên bản trên thanh trên cùng)",
-    "Nạp proxy WireGuard fastmiu từ fastaivn.com ở khay Proxy"
+    "Tự bật VPN cho Muse khi mở app (không cần cài Proton), nối được thì tự Kết nối Muse",
+    "Nhiều máy chủ VPN: chọn ngẫu nhiên, máy chủ lỗi thì tự thử máy chủ khác",
+    "Màn hình chờ có logo khi mở app; tự cập nhật bản mới ngay trong app"
   ],
   "proxies": [
     {
@@ -17,12 +17,5 @@
       "label": "fastmiu (WireGuard)",
       "url": "https://fastaivn.com/config/fastmiu.conf"
     }
-  ],
-  "pending": {
-    "version": "261212_4",
-    "file": "MuseVideoStudio_261212_4.exe",
-    "sha256": "d3830d2357130b90fb7ea9c99557182a1aefe112239630b61f6adfa885dc2f79",
-    "size": 102676686,
-    "built": "2026-12-12 01:47"
-  }
+  ]
 }
