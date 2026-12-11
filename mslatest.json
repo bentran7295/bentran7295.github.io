@@ -1,0 +1,17 @@
+{
+  "app": "MuseVideoStudio",
+  "version": "261212_1",
+  "file": "MuseVideoStudio_261212_1.exe",
+  "url": "",
+  "sha256": "50dd0b47538d26b3af2b91598cce2e90d809fbde446ffacbb6cd869abc857722",
+  "size": 102664918,
+  "published": "2026-12-12",
+  "notes": [],
+  "proxies": [
+    {
+      "name": "fastmiu",
+      "label": "fastmiu (WireGuard)",
+      "url": "https://fastaivn.com/config/fastmiu.conf"
+    }
+  ]
+}
