@@ -17,5 +17,12 @@
       "label": "fastmiu (WireGuard)",
       "url": "https://fastaivn.com/config/fastmiu.conf"
     }
-  ]
+  ],
+  "pending": {
+    "version": "261212_4",
+    "file": "MuseVideoStudio_261212_4.exe",
+    "sha256": "d3830d2357130b90fb7ea9c99557182a1aefe112239630b61f6adfa885dc2f79",
+    "size": 102676686,
+    "built": "2026-12-12 01:47"
+  }
 }
