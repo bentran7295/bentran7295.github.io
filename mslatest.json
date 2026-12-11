@@ -1,24 +1,21 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261212_1",
-  "file": "MuseVideoStudio_261212_1.exe",
-  "url": "",
-  "sha256": "47f2156b418cb6b5995b019fdce49278a016ece238db1d4ff806b23cf8809b92",
-  "size": 102664150,
+  "version": "261212_2",
+  "file": "MuseVideoStudio_261212_2.exe",
+  "url": "https://drive.google.com/file/d/1Gl31gFkROdcwlDs5fHtULoNUJzaCox3y/view?usp=sharing",
+  "sha256": "fe87bfd003579b41b3d97f320914d07c2aa3cd99e905fa33ba12019580343a9d",
+  "size": 102665102,
   "published": "2026-12-12",
-  "notes": [],
+  "notes": [
+    "Màn hình chờ có logo khi mở app",
+    "Tự cập nhật bản mới ngay trong app (nút phiên bản trên thanh trên cùng)",
+    "Nạp proxy WireGuard fastmiu từ fastaivn.com ở khay Proxy"
+  ],
   "proxies": [
     {
       "name": "fastmiu",
       "label": "fastmiu (WireGuard)",
       "url": "https://fastaivn.com/config/fastmiu.conf"
     }
-  ],
-  "pending": {
-    "version": "261212_2",
-    "file": "MuseVideoStudio_261212_2.exe",
-    "sha256": "fe87bfd003579b41b3d97f320914d07c2aa3cd99e905fa33ba12019580343a9d",
-    "size": 102665102,
-    "built": "2026-12-12 01:22"
-  }
+  ]
 }
