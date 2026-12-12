@@ -11,11 +11,11 @@
     "Nhiều máy chủ VPN: chọn ngẫu nhiên, máy chủ lỗi thì tự thử máy chủ khác",
     "Màn hình chờ có logo khi mở app; tự cập nhật bản mới ngay trong app"
   ],
-  "proxies": [
-    {
-      "name": "fastmiu",
-      "label": "fastmiu (WireGuard)",
-      "url": "https://fastaivn.com/config/fastmiu.conf"
-    }
-  ]
+  "pending": {
+    "version": "261212_5",
+    "file": "MuseVideoStudio_261212_5.exe",
+    "sha256": "6bbfcf9fd887e9a71b2d50437fe7090651318dbe129f5e3e458c727551d93565",
+    "size": 102673551,
+    "built": "2026-12-12 18:11"
+  }
 }
