@@ -1,0 +1,214 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: transparent;
+        font-family: monospace;
+      }
+    </style>
+  </head>
+  <body><script type="module">
+    // Production Firebase configuration for fastai2609
+    const firebaseConfig = {
+      apiKey: "AIzaSyC1g2LX72MkVJ9l9RZ_Yiosx-7kMFd9DK4",
+      authDomain: "fastai2609.firebaseapp.com",
+      projectId: "fastai2609",
+      storageBucket: "fastai2609.firebasestorage.app",
+      messagingSenderId: "446866267447",
+      appId: "1:446866267447:web:d8bd9fe79806bb80b34eb2",
+      measurementId: "G-R06EZK0J66"
+    };
+
+    function parseExpiry(val) {
+      if (!val) return null;
+
+      // 1. String formats (yyyyMMdd, yyyy-MM-dd, ISO)
+      if (typeof val === 'string') {
+        const clean = val.trim();
+        const compact = clean.match(/^(\d{4})(\d{2})(\d{2})$/);
+        if (compact) {
+          const d = new Date(Date.UTC(Number(compact[1]), Number(compact[2]) - 1, Number(compact[3]), 23, 59, 59));
+          return { timestamp: d.getTime(), yyyyMMdd: compact[1] + compact[2] + compact[3] };
+        }
+        const iso = clean.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+        if (iso) {
+          const yyyy = iso[1];
+          const mm = iso[2].padStart(2, '0');
+          const dd = iso[3].padStart(2, '0');
+          const d = new Date(Date.UTC(Number(yyyy), Number(mm) - 1, Number(dd), 23, 59, 59));
+          return { timestamp: d.getTime(), yyyyMMdd: yyyy + mm + dd };
+        }
+      }
+
+      // 2. Objects (Timestamp { seconds, nanoseconds } or Date)
+      let millis = null;
+      if (typeof val === 'object' && val !== null) {
+        if (typeof val.toDate === 'function') {
+          millis = val.toDate().getTime();
+        } else if (typeof val.seconds === 'number') {
+          millis = val.seconds * 1000;
+        } else if (typeof val.seconds === 'string') {
+          millis = parseInt(val.seconds, 10) * 1000;
+        }
+      } else if (typeof val === 'number') {
+        millis = val < 10000000000 ? val * 1000 : val;
+      }
+
+      if (millis !== null && !isNaN(millis)) {
+        const date = new Date(millis);
+        const yyyy = date.getUTCFullYear().toString();
+        const mm = String(date.getUTCMonth() + 1).padStart(2, '0');
+        const dd = String(date.getUTCDate()).padStart(2, '0');
+        return { timestamp: millis, yyyyMMdd: yyyy + mm + dd };
+      }
+      return null;
+    }
+
+    // Helper to extract fields from Firestore REST API documents
+    function extractRestFields(fields) {
+      if (!fields) return {};
+      const res = {};
+      for (const key in fields) {
+        const valObj = fields[key];
+        if (valObj.stringValue !== undefined) {
+          res[key] = valObj.stringValue;
+        } else if (valObj.integerValue !== undefined) {
+          res[key] = parseInt(valObj.integerValue, 10);
+        } else if (valObj.booleanValue !== undefined) {
+          res[key] = valObj.booleanValue;
+        } else if (valObj.timestampValue !== undefined) {
+          res[key] = valObj.timestampValue;
+        } else if (valObj.mapValue !== undefined) {
+          res[key] = extractRestFields(valObj.mapValue.fields);
+        }
+      }
+      return res;
+    }
+
+    async function checkLicenseViaRest(pid, ma) {
+      const expiries = [];
+      const cleanMa = ma.toLowerCase();
+
+      // Check projects/{pid}/licenses
+      try {
+        const url = `https://firestore.googleapis.com/v1/projects/${firebaseConfig.projectId}/databases/(default)/documents/projects/${encodeURIComponent(pid)}/licenses`;
+        const resp = await fetch(url);
+        if (resp.ok) {
+          const data = await resp.json();
+          const docs = data.documents || [];
+          for (const d of docs) {
+            const fields = extractRestFields(d.fields);
+            const docMachine = (fields.machineId || fields.deviceId || '').toString().trim().toLowerCase();
+            if (docMachine === cleanMa) {
+              const expVal = fields.expiresAt || (fields.signedPayload && fields.signedPayload.expiresAt);
+              const exp = parseExpiry(expVal);
+              if (exp) {
+                expiries.push({ ...exp, isRevoked: fields.status === 'REVOKED' });
+              }
+            }
+          }
+        }
+      } catch (e) {
+        console.warn('REST error for projects/' + pid + '/licenses:', e);
+      }
+
+      // Check machines/{ma}/projects/{pid}/licenses
+      try {
+        const url = `https://firestore.googleapis.com/v1/projects/${firebaseConfig.projectId}/databases/(default)/documents/machines/${encodeURIComponent(ma)}/projects/${encodeURIComponent(pid)}/licenses`;
+        const resp = await fetch(url);
+        if (resp.ok) {
+          const data = await resp.json();
+          const docs = data.documents || [];
+          for (const d of docs) {
+            const fields = extractRestFields(d.fields);
+            const expVal = fields.expiresAt || (fields.signedPayload && fields.signedPayload.expiresAt);
+            const exp = parseExpiry(expVal);
+            if (exp) {
+              expiries.push({ ...exp, isRevoked: fields.status === 'REVOKED' });
+            }
+          }
+        }
+      } catch (e) {}
+
+      return expiries;
+    }
+
+    async function checkLicenseViaSdk(pid, ma) {
+      try {
+        const { initializeApp } = await import('https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js');
+        const { getFirestore, collection, getDocs } = await import('https://www.gstatic.com/firebasejs/11.4.0/firebase-firestore.js');
+        
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const cleanMa = ma.toLowerCase();
+        const expiries = [];
+
+        const snapAll = await getDocs(collection(db, `projects/${pid}/licenses`));
+        snapAll.forEach((d) => {
+          const data = d.data();
+          const docMachine = (data.machineId || data.deviceId || '').toString().trim().toLowerCase();
+          if (docMachine === cleanMa) {
+            const exp = parseExpiry(data.expiresAt || (data.signedPayload && data.signedPayload.expiresAt));
+            if (exp) {
+              expiries.push({ ...exp, isRevoked: data.status === 'REVOKED' });
+            }
+          }
+        });
+
+        return expiries;
+      } catch (sdkErr) {
+        console.warn('SDK fallback error:', sdkErr);
+        return [];
+      }
+    }
+
+    async function checkLicense() {
+      const params = new URLSearchParams(window.location.search);
+      const pid = (params.get('pid') || params.get('projectId') || params.get('projectID') || '').trim();
+      const ma = (params.get('ma') || params.get('maMay') || params.get('machineId') || params.get('machine') || '').trim();
+
+      if (!pid || !ma) {
+        document.body.innerText = '';
+        return;
+      }
+
+      // Try fast REST API first (near zero latency, no heavy JS download)
+      let expiries = await checkLicenseViaRest(pid, ma);
+
+      // If nothing found or error, fallback to Firebase JS SDK
+      if (expiries.length === 0) {
+        const sdkExpiries = await checkLicenseViaSdk(pid, ma);
+        if (sdkExpiries.length > 0) {
+          expiries = sdkExpiries;
+        }
+      }
+
+      if (expiries.length === 0) {
+        document.body.innerText = '';
+        return;
+      }
+
+      // Filter out revoked licenses if active ones exist
+      const active = expiries.filter(f => !f.isRevoked);
+      const candidates = active.length > 0 ? active : expiries;
+      
+      // Get maximum expiration timestamp
+      candidates.sort((a, b) => b.timestamp - a.timestamp);
+
+      const maxDate = candidates[0].yyyyMMdd;
+      document.title = maxDate;
+      // Output strictly only yyyyMMdd without any HTML elements
+      document.body.innerText = maxDate;
+    }
+
+    checkLicense().catch((err) => {
+      console.error('License check error:', err);
+      document.body.innerText = '';
+    });
+  </script></body>
+</html>
