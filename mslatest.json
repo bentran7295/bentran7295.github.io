@@ -11,5 +11,12 @@
     "Thẻ tài khoản Muse gọn hơn: nút Kiểm tra, 🌐, 🚫 video, dấu ✕ để xoá",
     "Nút đầu Dàn tài khoản gọn hơn: Làm mới, Đăng nhập lại, Đăng nhập nhiều email, Đăng nhập tay",
     "Trang Tài khoản Muse căn giữa, các khối thẳng mép"
-  ]
+  ],
+  "pending": {
+    "version": "261214_5",
+    "file": "MuseVideoStudio_261214_5.exe",
+    "sha256": "9e987299f072c8a518ecb35944e815d11a7f738ef77d4a756723e5869c52a337",
+    "size": 104236288,
+    "built": "2026-12-14 20:20"
+  }
 }
