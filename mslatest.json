@@ -9,5 +9,12 @@
   "notes": [
     "Sửa lỗi tạo ảnh / video hỏng ngay với «server rejected WebSocket connection: HTTP 500» trên máy có Chrome bản mới (158): app tự nối lại cửa sổ Chrome, không còn để lại cửa sổ trắng",
     "Khi muse.ai chưa nhận lệnh, app tự gửi lại sau 45 giây thay vì báo «không phản hồi»"
-  ]
+  ],
+  "pending": {
+    "version": "261214_3",
+    "file": "MuseVideoStudio_261214_3.exe",
+    "sha256": "e8ceb3eff06b4a26c7818c59f6be7c5217818a82b7693861b4c0163042d61e37",
+    "size": 104232842,
+    "built": "2026-12-14 16:11"
+  }
 }
