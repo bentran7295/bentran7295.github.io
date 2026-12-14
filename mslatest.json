@@ -1,20 +1,16 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261214_2",
-  "file": "MuseVideoStudio_261214_2.exe",
-  "url": "https://drive.google.com/file/d/1E8uF3AXcqjiZ5D7UyZpOOGD8GjxWwsOI/view?usp=sharing",
-  "sha256": "d241810e24bf135cb32eee31594550b469d02be95a00a5e59369af6528b68b83",
-  "size": 104228431,
+  "version": "261214_3",
+  "file": "MuseVideoStudio_261214_3.exe",
+  "url": "https://drive.google.com/file/d/12b8yTnDLgQVvVzWS2xL_rdMb73eSpuvu/view?usp=sharing",
+  "sha256": "e8ceb3eff06b4a26c7818c59f6be7c5217818a82b7693861b4c0163042d61e37",
+  "size": 104232842,
   "published": "2026-12-14",
   "notes": [
-    "Sửa lỗi tạo ảnh / video hỏng ngay với «server rejected WebSocket connection: HTTP 500» trên máy có Chrome bản mới (158): app tự nối lại cửa sổ Chrome, không còn để lại cửa sổ trắng",
-    "Khi muse.ai chưa nhận lệnh, app tự gửi lại sau 45 giây thay vì báo «không phản hồi»"
-  ],
-  "pending": {
-    "version": "261214_3",
-    "file": "MuseVideoStudio_261214_3.exe",
-    "sha256": "e8ceb3eff06b4a26c7818c59f6be7c5217818a82b7693861b4c0163042d61e37",
-    "size": 104232842,
-    "built": "2026-12-14 16:11"
-  }
+    "Sửa lỗi tài khoản Muse báo 'cannot attach to new Chrome window' sau khi app tự kiểm tra Google Flow",
+    "Đổi proxy / nạp file VPN (.conf) khi đang kết nối Muse giờ áp dụng ngay",
+    "Trình duyệt Muse chặn lộ IP thật qua WebRTC, dùng ngôn ngữ en-US",
+    "Đăng nhập lại Cấp 2: Reset đúng tên trợ lý và tự chọn tên khi muse.ai hỏi",
+    "Hộp hỏi đăng nhập lại khi kết nối chỉ hiện khi mọi tài khoản bị chặn video theo vùng"
+  ]
 }
