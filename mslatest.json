@@ -10,5 +10,12 @@
     "Proxy cho Muse: nút Dừng VPN in App / Bật VPN in App, dừng không xoá proxy đã nhập",
     "Lấy sản phẩm Shopee / TikTok: gặp đăng nhập hoặc captcha thì cửa sổ Chrome hiện lên ngay để bạn xác minh",
     "Thẻ tài khoản Muse gọn nút hơn"
-  ]
+  ],
+  "pending": {
+    "version": "261217_1",
+    "file": "MuseVideoStudio_261217_1.exe",
+    "sha256": "768916dc8b6bc4b10bca4bbbe0d03b42ba85ce86c5ea869e78dc153e7d09292a",
+    "size": 104244689,
+    "built": "2026-12-17 01:22"
+  }
 }
