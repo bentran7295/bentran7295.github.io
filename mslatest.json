@@ -1,20 +1,14 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261217_2",
-  "file": "MuseVideoStudio_261217_2.exe",
-  "url": "https://drive.google.com/file/d/1z-qN4LpQ1QfiGB-vKsaHf16dssK-YM2S/view?usp=sharing",
-  "sha256": "acdaa5fc84c4ba07324fa662655729378c3049f5de54d3702155d2572814cf13",
-  "size": 104250454,
+  "version": "261217_3",
+  "file": "MuseVideoStudio_261217_3.exe",
+  "url": "https://drive.google.com/file/d/1zqjmtGOXSamWeuQbKA45C58RdtuLeiAd/view?usp=sharing",
+  "sha256": "a9b7fa0a1ed9b39844227476f09a83d7066074e5e1eb8f4e4b311ee5811ea2f2",
+  "size": 104249099,
   "published": "2026-12-17",
   "notes": [
-    "Đồng nhất giọng: ô 🔒 ở Hàng loạt V2 và Podcast giữ mọi shot của 1 video trên cùng 1 tài khoản Muse cho giọng đồng đều",
-    "Hình chân thật (Hàng loạt V2): mở app ô luôn tắt; cảnh cận mặt chỉ tả môi và vân da, màu da và nốt ruồi giữ đúng ảnh nhân vật"
-  ],
-  "pending": {
-    "version": "261217_3",
-    "file": "MuseVideoStudio_261217_3.exe",
-    "sha256": "a9b7fa0a1ed9b39844227476f09a83d7066074e5e1eb8f4e4b311ee5811ea2f2",
-    "size": 104249099,
-    "built": "2026-12-17 17:06"
-  }
+    "Hàng loạt V2: bỏ đoạn mô tả dài của nhóm Review sản phẩm POV cho gọn màn hình",
+    "Hình chân thật: mở app ô luôn tắt; cảnh cận mặt chỉ tả môi và vân da, màu da và nốt ruồi giữ đúng ảnh nhân vật",
+    "Đồng nhất giọng: ô 🔒 ở Hàng loạt V2 và Podcast giữ mọi shot của 1 video trên cùng 1 tài khoản Muse"
+  ]
 }
