@@ -10,5 +10,12 @@
     "Hàng loạt V2: bỏ đoạn mô tả dài của nhóm Review sản phẩm POV cho gọn màn hình",
     "Hình chân thật: mở app ô luôn tắt; cảnh cận mặt chỉ tả môi và vân da, màu da và nốt ruồi giữ đúng ảnh nhân vật",
     "Đồng nhất giọng: ô 🔒 ở Hàng loạt V2 và Podcast giữ mọi shot của 1 video trên cùng 1 tài khoản Muse"
-  ]
+  ],
+  "pending": {
+    "version": "261217_4",
+    "file": "MuseVideoStudio_261217_4.exe",
+    "sha256": "944a7c908952415227261507d9a78df8862e5593714cbf447c28e4855c47710e",
+    "size": 104251955,
+    "built": "2026-12-17 17:50"
+  }
 }
