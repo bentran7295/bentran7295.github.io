@@ -9,5 +9,12 @@
   "notes": [
     "Đồng nhất giọng: ô 🔒 ở Hàng loạt V2 và Podcast giữ mọi shot của 1 video trên cùng 1 tài khoản Muse cho giọng đồng đều",
     "Hình chân thật (Hàng loạt V2): mở app ô luôn tắt; cảnh cận mặt chỉ tả môi và vân da, màu da và nốt ruồi giữ đúng ảnh nhân vật"
-  ]
+  ],
+  "pending": {
+    "version": "261217_3",
+    "file": "MuseVideoStudio_261217_3.exe",
+    "sha256": "a9b7fa0a1ed9b39844227476f09a83d7066074e5e1eb8f4e4b311ee5811ea2f2",
+    "size": 104249099,
+    "built": "2026-12-17 17:06"
+  }
 }
