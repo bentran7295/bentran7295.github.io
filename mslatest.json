@@ -10,5 +10,12 @@
     "Kho tài khoản Muse: tài khoản hết hạn mức video 24 giờ thì tự xin tài khoản bù, vẫn giữ tài khoản cũ",
     "Tài khoản kho đăng nhập lỗi: app tự hiện lên và mở đúng chỗ Cài đặt › Tài khoản Muse để xử lý",
     "Ô Kho hiện các tài khoản đã được cấp"
-  ]
+  ],
+  "pending": {
+    "version": "261217_2",
+    "file": "MuseVideoStudio_261217_2.exe",
+    "sha256": "acdaa5fc84c4ba07324fa662655729378c3049f5de54d3702155d2572814cf13",
+    "size": 104250454,
+    "built": "2026-12-17 16:57"
+  }
 }
