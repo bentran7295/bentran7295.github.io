@@ -1,21 +1,13 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261217_1",
-  "file": "MuseVideoStudio_261217_1.exe",
-  "url": "https://drive.google.com/file/d/1lydJNEFO1p9Ud0OJPyWCmYriGY7knnNC/view?usp=sharing",
-  "sha256": "768916dc8b6bc4b10bca4bbbe0d03b42ba85ce86c5ea869e78dc153e7d09292a",
-  "size": 104244689,
+  "version": "261217_2",
+  "file": "MuseVideoStudio_261217_2.exe",
+  "url": "https://drive.google.com/file/d/1z-qN4LpQ1QfiGB-vKsaHf16dssK-YM2S/view?usp=sharing",
+  "sha256": "acdaa5fc84c4ba07324fa662655729378c3049f5de54d3702155d2572814cf13",
+  "size": 104250454,
   "published": "2026-12-17",
   "notes": [
-    "Kho tài khoản Muse: tài khoản hết hạn mức video 24 giờ thì tự xin tài khoản bù, vẫn giữ tài khoản cũ",
-    "Tài khoản kho đăng nhập lỗi: app tự hiện lên và mở đúng chỗ Cài đặt › Tài khoản Muse để xử lý",
-    "Ô Kho hiện các tài khoản đã được cấp"
-  ],
-  "pending": {
-    "version": "261217_2",
-    "file": "MuseVideoStudio_261217_2.exe",
-    "sha256": "acdaa5fc84c4ba07324fa662655729378c3049f5de54d3702155d2572814cf13",
-    "size": 104250454,
-    "built": "2026-12-17 16:57"
-  }
+    "Đồng nhất giọng: ô 🔒 ở Hàng loạt V2 và Podcast giữ mọi shot của 1 video trên cùng 1 tài khoản Muse cho giọng đồng đều",
+    "Hình chân thật (Hàng loạt V2): mở app ô luôn tắt; cảnh cận mặt chỉ tả môi và vân da, màu da và nốt ruồi giữ đúng ảnh nhân vật"
+  ]
 }
