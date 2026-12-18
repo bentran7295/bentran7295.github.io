@@ -1,20 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261217_4",
-  "file": "MuseVideoStudio_261217_4.exe",
-  "url": "https://drive.google.com/file/d/1QaZzbQuCyOy1IxIq1GCMqc1pmXYItEWc/view?usp=sharing",
-  "sha256": "944a7c908952415227261507d9a78df8862e5593714cbf447c28e4855c47710e",
-  "size": 104251955,
-  "published": "2026-12-17",
+  "version": "261218_1",
+  "file": "MuseVideoStudio_261218_1.exe",
+  "url": "https://drive.google.com/file/d/1KwD8oCh5v72g9LoBvwtlvVIDgNN5izqu/view?usp=sharing",
+  "sha256": "9fd986d94a51ceb462dfb30be688f24b9ba263da9387325f7c63206d4f8f63b0",
+  "size": 104253792,
+  "published": "2026-12-18",
   "notes": [
-    "Sửa Google Flow: trang chủ Flow mới chuyển nút «Dự án mới» vào tab «Dự án» — app tự mở đúng tab, tạo dự án Flow mới được trở lại",
-    "Hết cảnh báo «Google Flow đã đổi giao diện» ở mục Dự án mới"
-  ],
-  "pending": {
-    "version": "261218_1",
-    "file": "MuseVideoStudio_261218_1.exe",
-    "sha256": "9fd986d94a51ceb462dfb30be688f24b9ba263da9387325f7c63206d4f8f63b0",
-    "size": 104253792,
-    "built": "2026-12-18 12:35"
-  }
+    "Podcast: chọn tạo video bằng Muse hoặc Veo / Flow (12 giọng Veo-Flow giữ cố định giọng, ảnh MC vẽ bằng Nano Banana)",
+    "Podcast: chọn nhân vật thì lấy luôn ảnh nhân vật trong Cài đặt làm ảnh MC; tắt hình minh hoạ thì ẩn ô ảnh + mô tả",
+    "Báo đúng lỗi Google Flow (vd chặn vì giống người nổi tiếng) thay vì «Tài khoản Muse lỗi»",
+    "Tài khoản Muse hết hạn mức video 7 ngày: tạm nghỉ 7 ngày và kho Muse cấp tài khoản bù"
+  ]
 }
