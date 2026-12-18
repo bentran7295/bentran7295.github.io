@@ -11,5 +11,12 @@
     "Podcast: chọn nhân vật thì lấy luôn ảnh nhân vật trong Cài đặt làm ảnh MC; tắt hình minh hoạ thì ẩn ô ảnh + mô tả",
     "Báo đúng lỗi Google Flow (vd chặn vì giống người nổi tiếng) thay vì «Tài khoản Muse lỗi»",
     "Tài khoản Muse hết hạn mức video 7 ngày: tạm nghỉ 7 ngày và kho Muse cấp tài khoản bù"
-  ]
+  ],
+  "pending": {
+    "version": "261218_2",
+    "file": "MuseVideoStudio_261218_2.exe",
+    "sha256": "2c4b41ab545e4d5a26562005c92facb643b58e43c8be1c0907b97ac95fb88763",
+    "size": 104255913,
+    "built": "2026-12-18 13:14"
+  }
 }
