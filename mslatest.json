@@ -1,22 +1,13 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261218_1",
-  "file": "MuseVideoStudio_261218_1.exe",
-  "url": "https://drive.google.com/file/d/1KwD8oCh5v72g9LoBvwtlvVIDgNN5izqu/view?usp=sharing",
-  "sha256": "9fd986d94a51ceb462dfb30be688f24b9ba263da9387325f7c63206d4f8f63b0",
-  "size": 104253792,
+  "version": "261218_2",
+  "file": "MuseVideoStudio_261218_2.exe",
+  "url": "https://drive.google.com/file/d/1fMmC5P7QMQD_5mAI2bPCkdBvvs3ZtMsl/view?usp=sharing",
+  "sha256": "2c4b41ab545e4d5a26562005c92facb643b58e43c8be1c0907b97ac95fb88763",
+  "size": 104255913,
   "published": "2026-12-18",
   "notes": [
-    "Podcast: chọn tạo video bằng Muse hoặc Veo / Flow (12 giọng Veo-Flow giữ cố định giọng, ảnh MC vẽ bằng Nano Banana)",
-    "Podcast: chọn nhân vật thì lấy luôn ảnh nhân vật trong Cài đặt làm ảnh MC; tắt hình minh hoạ thì ẩn ô ảnh + mô tả",
-    "Báo đúng lỗi Google Flow (vd chặn vì giống người nổi tiếng) thay vì «Tài khoản Muse lỗi»",
-    "Tài khoản Muse hết hạn mức video 7 ngày: tạm nghỉ 7 ngày và kho Muse cấp tài khoản bù"
-  ],
-  "pending": {
-    "version": "261218_2",
-    "file": "MuseVideoStudio_261218_2.exe",
-    "sha256": "2c4b41ab545e4d5a26562005c92facb643b58e43c8be1c0907b97ac95fb88763",
-    "size": 104255913,
-    "built": "2026-12-18 13:14"
-  }
+    "Google Flow: mở dự án mới tự bỏ qua bảng hướng dẫn / hộp chào mừng và tắt «Tác nhân Flow», bấm lại nếu bấm hụt",
+    "Lỗi «Không mở được dự án Flow mới» nay ghi rõ trang đang thấy gì để sửa nhanh"
+  ]
 }
