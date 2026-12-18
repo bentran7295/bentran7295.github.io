@@ -9,5 +9,12 @@
   "notes": [
     "Sửa Google Flow: trang chủ Flow mới chuyển nút «Dự án mới» vào tab «Dự án» — app tự mở đúng tab, tạo dự án Flow mới được trở lại",
     "Hết cảnh báo «Google Flow đã đổi giao diện» ở mục Dự án mới"
-  ]
+  ],
+  "pending": {
+    "version": "261218_1",
+    "file": "MuseVideoStudio_261218_1.exe",
+    "sha256": "9fd986d94a51ceb462dfb30be688f24b9ba263da9387325f7c63206d4f8f63b0",
+    "size": 104253792,
+    "built": "2026-12-18 12:35"
+  }
 }
