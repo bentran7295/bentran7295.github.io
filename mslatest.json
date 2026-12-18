@@ -9,5 +9,12 @@
   "notes": [
     "Google Flow: mở dự án mới tự bỏ qua bảng hướng dẫn / hộp chào mừng và tắt «Tác nhân Flow», bấm lại nếu bấm hụt",
     "Lỗi «Không mở được dự án Flow mới» nay ghi rõ trang đang thấy gì để sửa nhanh"
-  ]
+  ],
+  "pending": {
+    "version": "261218_3",
+    "file": "MuseVideoStudio_261218_3.exe",
+    "sha256": "fd5be39e7f30b6259dd0ecd857eb0189dfbc40bec35e4e6c16365fc4d511fef7",
+    "size": 104257655,
+    "built": "2026-12-18 17:11"
+  }
 }
