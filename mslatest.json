@@ -11,5 +11,12 @@
     "Google Flow chạy nhanh hơn: mỗi luồng tự sang dự án Flow mới sau 30 clip (dự án đầy làm trang nặng, tốn RAM)",
     "Podcast trên Veo / Flow: prompt cảnh riêng, lời thoại dày hơn nên ít cảnh hơn, số luồng theo tài khoản Flow; Veo vẽ luôn hình minh hoạ trong cảnh, bỏ bước vẽ riêng",
     "Podcast: «Chạy tự động» tự viết lại kịch bản khi đổi chủ đề / số cảnh / engine và làm lại clip của engine khác"
-  ]
+  ],
+  "pending": {
+    "version": "261219_2",
+    "file": "MuseVideoStudio_261219_2.exe",
+    "sha256": "465b8b1c7612ed2943aafa71c97bea393407c4d7e37679257d53d5ddb27b1845",
+    "size": 104264201,
+    "built": "2026-12-19 16:58"
+  }
 }
