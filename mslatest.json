@@ -10,5 +10,12 @@
     "Google Flow: sửa lỗi «Không tìm thấy nút Bắt đầu tạo» ở tài khoản Flow giao diện mới (không có nút tạo) — app bấm Enter trong ô câu lệnh",
     "Cài đặt › Google Flow: nút «🌐 Mở Chrome» đưa cửa sổ Chrome của tài khoản lên trước",
     "Cài đặt: menu trái đứng yên khi cuộn; danh sách giọng gọn, rê chuột để xem mô tả"
-  ]
+  ],
+  "pending": {
+    "version": "261219_3",
+    "file": "MuseVideoStudio_261219_3.exe",
+    "sha256": "1a2492ed3b6c7a7de0cd471504bbcbe4b1c6050d3e8498fba1d13ea40df8abe3",
+    "size": 104268460,
+    "built": "2026-12-19 17:59"
+  }
 }
