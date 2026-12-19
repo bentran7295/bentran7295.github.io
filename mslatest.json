@@ -1,22 +1,14 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261219_1",
-  "file": "MuseVideoStudio_261219_1.exe",
-  "url": "https://drive.google.com/file/d/1cdKzWGD6sTUA51Yoln6n7j1bZbCRyseU/view?usp=sharing",
-  "sha256": "d9622582928b8e45bc8cdacff97c99330e986cd569df6829b401e78660e09e39",
-  "size": 104260008,
+  "version": "261219_2",
+  "file": "MuseVideoStudio_261219_2.exe",
+  "url": "https://drive.google.com/file/d/1L0iq63eqi7yphbsUvlt8CdtM6KXGBfjJ/view?usp=sharing",
+  "sha256": "465b8b1c7612ed2943aafa71c97bea393407c4d7e37679257d53d5ddb27b1845",
+  "size": 104264201,
   "published": "2026-12-19",
   "notes": [
-    "Google Flow: sửa lỗi «Không tìm thấy nút Bắt đầu tạo» — app chờ và dọn bảng che rồi mới bấm tạo",
-    "Google Flow chạy nhanh hơn: mỗi luồng tự sang dự án Flow mới sau 30 clip (dự án đầy làm trang nặng, tốn RAM)",
-    "Podcast trên Veo / Flow: prompt cảnh riêng, lời thoại dày hơn nên ít cảnh hơn, số luồng theo tài khoản Flow; Veo vẽ luôn hình minh hoạ trong cảnh, bỏ bước vẽ riêng",
-    "Podcast: «Chạy tự động» tự viết lại kịch bản khi đổi chủ đề / số cảnh / engine và làm lại clip của engine khác"
-  ],
-  "pending": {
-    "version": "261219_2",
-    "file": "MuseVideoStudio_261219_2.exe",
-    "sha256": "465b8b1c7612ed2943aafa71c97bea393407c4d7e37679257d53d5ddb27b1845",
-    "size": 104264201,
-    "built": "2026-12-19 16:58"
-  }
+    "Google Flow: sửa lỗi «Không tìm thấy nút Bắt đầu tạo» ở tài khoản Flow giao diện mới (không có nút tạo) — app bấm Enter trong ô câu lệnh",
+    "Cài đặt › Google Flow: nút «🌐 Mở Chrome» đưa cửa sổ Chrome của tài khoản lên trước",
+    "Cài đặt: menu trái đứng yên khi cuộn; danh sách giọng gọn, rê chuột để xem mô tả"
+  ]
 }
