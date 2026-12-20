@@ -10,5 +10,12 @@
     "Google Flow: sửa lỗi «Tải khung hình đầu lên Flow quá lâu» trên máy yếu — ảnh đã tải lên một lần thì các cảnh sau chọn lại ngay, không tải lại",
     "Chọn tạo video bằng Google Flow: app tạm dừng Muse (ngắt kết nối, tắt trình duyệt ngầm và VPN của app) cho nhẹ máy; chọn lại Muse thì tự nối lại",
     "Google Flow chạy thẳng ra mạng của máy, không đi qua VPN của app"
-  ]
+  ],
+  "pending": {
+    "version": "261220_1",
+    "file": "MuseVideoStudio_261220_1.exe",
+    "sha256": "e78613808eba37d12d3ebdbbb5f95aac8358fc2369942e2338a6728f0c9fb4f1",
+    "size": 104283850,
+    "built": "2026-12-20 11:40"
+  }
 }
