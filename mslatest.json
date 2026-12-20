@@ -1,21 +1,14 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261219_2",
-  "file": "MuseVideoStudio_261219_2.exe",
-  "url": "https://drive.google.com/file/d/1L0iq63eqi7yphbsUvlt8CdtM6KXGBfjJ/view?usp=sharing",
-  "sha256": "465b8b1c7612ed2943aafa71c97bea393407c4d7e37679257d53d5ddb27b1845",
-  "size": 104264201,
-  "published": "2026-12-19",
+  "version": "261219_3",
+  "file": "MuseVideoStudio_261219_3.exe",
+  "url": "https://drive.google.com/file/d/1FzE2RQj6OpwWxSoLQ1jkSm-lWs1wUtBE/view?usp=sharing",
+  "sha256": "1a2492ed3b6c7a7de0cd471504bbcbe4b1c6050d3e8498fba1d13ea40df8abe3",
+  "size": 104268460,
+  "published": "2026-12-20",
   "notes": [
-    "Google Flow: sửa lỗi «Không tìm thấy nút Bắt đầu tạo» ở tài khoản Flow giao diện mới (không có nút tạo) — app bấm Enter trong ô câu lệnh",
-    "Cài đặt › Google Flow: nút «🌐 Mở Chrome» đưa cửa sổ Chrome của tài khoản lên trước",
-    "Cài đặt: menu trái đứng yên khi cuộn; danh sách giọng gọn, rê chuột để xem mô tả"
-  ],
-  "pending": {
-    "version": "261219_3",
-    "file": "MuseVideoStudio_261219_3.exe",
-    "sha256": "1a2492ed3b6c7a7de0cd471504bbcbe4b1c6050d3e8498fba1d13ea40df8abe3",
-    "size": 104268460,
-    "built": "2026-12-19 17:59"
-  }
+    "Google Flow: sửa lỗi «Tải khung hình đầu lên Flow quá lâu» trên máy yếu — ảnh đã tải lên một lần thì các cảnh sau chọn lại ngay, không tải lại",
+    "Chọn tạo video bằng Google Flow: app tạm dừng Muse (ngắt kết nối, tắt trình duyệt ngầm và VPN của app) cho nhẹ máy; chọn lại Muse thì tự nối lại",
+    "Google Flow chạy thẳng ra mạng của máy, không đi qua VPN của app"
+  ]
 }
