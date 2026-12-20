@@ -11,5 +11,12 @@
     "Cảnh báo «⚠️ Flow đang qua VPN» trên thanh trên (VPN cả máy dễ làm Google đánh dấu tài khoản)",
     "Flow đọc mã lỗi thật, ô lỗi tạm thời thì bấm «Thử lại» thay vì tạo lại clip",
     "Podcast: viết kịch bản nhanh hơn, nhắc khi đang dùng kịch bản dán sẵn, đồng bộ giữa nhiều cửa sổ"
-  ]
+  ],
+  "pending": {
+    "version": "261220_2",
+    "file": "MuseVideoStudio_261220_2.exe",
+    "sha256": "813881ae6f93ae8952a40180cfac6d5ddfd301bc3d45234f58816fb4509d31b2",
+    "size": 104282266,
+    "built": "2026-12-20 17:56"
+  }
 }
