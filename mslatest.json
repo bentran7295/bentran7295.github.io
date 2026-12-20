@@ -1,21 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261219_3",
-  "file": "MuseVideoStudio_261219_3.exe",
-  "url": "https://drive.google.com/file/d/1FzE2RQj6OpwWxSoLQ1jkSm-lWs1wUtBE/view?usp=sharing",
-  "sha256": "1a2492ed3b6c7a7de0cd471504bbcbe4b1c6050d3e8498fba1d13ea40df8abe3",
-  "size": 104268460,
+  "version": "261220_1",
+  "file": "MuseVideoStudio_261220_1.exe",
+  "url": "https://drive.google.com/file/d/1110HRH3am2cUdlpItXf463UxMv_Xpv4p/view?usp=sharing",
+  "sha256": "e78613808eba37d12d3ebdbbb5f95aac8358fc2369942e2338a6728f0c9fb4f1",
+  "size": 104283850,
   "published": "2026-12-20",
   "notes": [
-    "Google Flow: sửa lỗi «Tải khung hình đầu lên Flow quá lâu» trên máy yếu — ảnh đã tải lên một lần thì các cảnh sau chọn lại ngay, không tải lại",
-    "Chọn tạo video bằng Google Flow: app tạm dừng Muse (ngắt kết nối, tắt trình duyệt ngầm và VPN của app) cho nhẹ máy; chọn lại Muse thì tự nối lại",
-    "Google Flow chạy thẳng ra mạng của máy, không đi qua VPN của app"
-  ],
-  "pending": {
-    "version": "261220_1",
-    "file": "MuseVideoStudio_261220_1.exe",
-    "sha256": "e78613808eba37d12d3ebdbbb5f95aac8358fc2369942e2338a6728f0c9fb4f1",
-    "size": 104283850,
-    "built": "2026-12-20 11:40"
-  }
+    "Google Flow: tài khoản bị báo «hoạt động bất thường» tự nghỉ 30 phút, việc chuyển sang tài khoản khác",
+    "Cảnh báo «⚠️ Flow đang qua VPN» trên thanh trên (VPN cả máy dễ làm Google đánh dấu tài khoản)",
+    "Flow đọc mã lỗi thật, ô lỗi tạm thời thì bấm «Thử lại» thay vì tạo lại clip",
+    "Podcast: viết kịch bản nhanh hơn, nhắc khi đang dùng kịch bản dán sẵn, đồng bộ giữa nhiều cửa sổ"
+  ]
 }
