@@ -9,5 +9,12 @@
   "notes": [
     "Kho tài khoản Muse: thêm gói 3 tài khoản/ngày (gói 2 / 3 / 5 / 10)",
     "Kho Muse: tài khoản hết hạn mức video (24 giờ hoặc 7 ngày) được cấp bù mỗi ngày theo gói; mỗi tài khoản kho chỉ cấp cho 1 máy"
-  ]
+  ],
+  "pending": {
+    "version": "261221_1",
+    "file": "MuseVideoStudio_261221_1.exe",
+    "sha256": "5ba634fc1600ccbf18ccd0ef18f2f7dc3866384087d8862386a025582b997f8e",
+    "size": 107301599,
+    "built": "2026-12-21 12:57"
+  }
 }
