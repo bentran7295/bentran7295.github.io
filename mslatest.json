@@ -1,22 +1,14 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261221_1",
-  "file": "MuseVideoStudio_261221_1.exe",
-  "url": "https://drive.google.com/file/d/1dRFpodvjSCIYU9I9EylKwgCZVMDejz2k/view?usp=sharing",
-  "sha256": "5ba634fc1600ccbf18ccd0ef18f2f7dc3866384087d8862386a025582b997f8e",
-  "size": 107301599,
+  "version": "261221_2",
+  "file": "MuseVideoStudio_261221_2.exe",
+  "url": "https://drive.google.com/file/d/1Psanh34X1a_XXs8xV1IoXrP7_fSsdnxe/view?usp=sharing",
+  "sha256": "94155f9222ddc9a9f0359e692cf68019f953dc4145f5300d91bd2fe14232c776",
+  "size": 107314514,
   "published": "2026-12-21",
   "notes": [
-    "Giọng đọc VieNeu: thêm sẵn giọng mẫu «Sale Nữ Live» (giọng nữ bán hàng livestream)",
-    "Trend › Storyboard POV: thêm clip 2 s / 4 s cho câu ngắn; làm bằng Google Flow thì Veo đọc lời ngay trong clip",
-    "Google Flow: sửa lỗi nhận nhầm video cũ trong dự án khi đang có video khác chưa tạo xong",
-    "Tab 🔥 Trend: thẻ Mâm Ngũ Quả, Storyboard POV, Làm Nail, Bao Lì Xì Tết 2027"
-  ],
-  "pending": {
-    "version": "261221_2",
-    "file": "MuseVideoStudio_261221_2.exe",
-    "sha256": "94155f9222ddc9a9f0359e692cf68019f953dc4145f5300d91bd2fe14232c776",
-    "size": 107314514,
-    "built": "2026-12-21 15:01"
-  }
+    "Trend: thẻ mới «Video nấu ăn bán hàng» — AI gợi ý món viral từ sản phẩm, POV nấu ăn, cảnh cuối KOC review",
+    "Video nấu ăn: chọn nhân vật trong Cài đặt làm KOC; tải nhiều ảnh nguyên liệu / bước làm / thành phẩm; 1–6 cảnh, 4–10 giây mỗi cảnh",
+    "Tab Trend: Storyboard POV lên đầu danh sách"
+  ]
 }
