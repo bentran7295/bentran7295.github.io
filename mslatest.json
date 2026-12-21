@@ -1,20 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261220_2",
-  "file": "MuseVideoStudio_261220_2.exe",
-  "url": "https://drive.google.com/file/d/1f2_FukW0HDK2AuLjWLoihMERyzrU7IE_/view?usp=sharing",
-  "sha256": "813881ae6f93ae8952a40180cfac6d5ddfd301bc3d45234f58816fb4509d31b2",
-  "size": 104282266,
-  "published": "2026-12-20",
+  "version": "261221_1",
+  "file": "MuseVideoStudio_261221_1.exe",
+  "url": "https://drive.google.com/file/d/1dRFpodvjSCIYU9I9EylKwgCZVMDejz2k/view?usp=sharing",
+  "sha256": "5ba634fc1600ccbf18ccd0ef18f2f7dc3866384087d8862386a025582b997f8e",
+  "size": 107301599,
+  "published": "2026-12-21",
   "notes": [
-    "Kho tài khoản Muse: thêm gói 3 tài khoản/ngày (gói 2 / 3 / 5 / 10)",
-    "Kho Muse: tài khoản hết hạn mức video (24 giờ hoặc 7 ngày) được cấp bù mỗi ngày theo gói; mỗi tài khoản kho chỉ cấp cho 1 máy"
-  ],
-  "pending": {
-    "version": "261221_1",
-    "file": "MuseVideoStudio_261221_1.exe",
-    "sha256": "5ba634fc1600ccbf18ccd0ef18f2f7dc3866384087d8862386a025582b997f8e",
-    "size": 107301599,
-    "built": "2026-12-21 12:57"
-  }
+    "Giọng đọc VieNeu: thêm sẵn giọng mẫu «Sale Nữ Live» (giọng nữ bán hàng livestream)",
+    "Trend › Storyboard POV: thêm clip 2 s / 4 s cho câu ngắn; làm bằng Google Flow thì Veo đọc lời ngay trong clip",
+    "Google Flow: sửa lỗi nhận nhầm video cũ trong dự án khi đang có video khác chưa tạo xong",
+    "Tab 🔥 Trend: thẻ Mâm Ngũ Quả, Storyboard POV, Làm Nail, Bao Lì Xì Tết 2027"
+  ]
 }
