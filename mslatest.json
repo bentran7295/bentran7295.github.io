@@ -11,5 +11,12 @@
     "Trend › Storyboard POV: thêm clip 2 s / 4 s cho câu ngắn; làm bằng Google Flow thì Veo đọc lời ngay trong clip",
     "Google Flow: sửa lỗi nhận nhầm video cũ trong dự án khi đang có video khác chưa tạo xong",
     "Tab 🔥 Trend: thẻ Mâm Ngũ Quả, Storyboard POV, Làm Nail, Bao Lì Xì Tết 2027"
-  ]
+  ],
+  "pending": {
+    "version": "261221_2",
+    "file": "MuseVideoStudio_261221_2.exe",
+    "sha256": "94155f9222ddc9a9f0359e692cf68019f953dc4145f5300d91bd2fe14232c776",
+    "size": 107314514,
+    "built": "2026-12-21 15:01"
+  }
 }
