@@ -11,5 +11,12 @@
     "Mâm AI vẽ: thêm lựa chọn Có chuối / Không chuối",
     "Mâm Ngũ Quả: các bản video nằm cùng hàng, bấm «Đã lưu …» để mở thư mục và chọn sẵn file",
     "Sửa lỗi nút mở thư mục phim mở nhầm sang Documents khi đường dẫn có dấu cách"
-  ]
+  ],
+  "pending": {
+    "version": "261223_1",
+    "file": "MuseVideoStudio_261223_1.exe",
+    "sha256": "0d4791618cb9c792a88228ec976878eee2d6af314a4155650f0765999d02d271",
+    "size": 107346587,
+    "built": "2026-12-23 00:20"
+  }
 }
