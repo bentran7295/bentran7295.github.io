@@ -1,22 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261222_3",
-  "file": "MuseVideoStudio_261222_3.exe",
-  "url": "https://drive.google.com/file/d/1nc8oAKCFrIHOr0sbuLKTYUBS0IB114vN/view?usp=sharing",
-  "sha256": "93e4adfd4d7341b669e36e7e6160cd51429a6caeb23c733ca7a4f20d82a08774",
-  "size": 107330844,
+  "version": "261222_4",
+  "file": "MuseVideoStudio_261222_4.exe",
+  "url": "https://drive.google.com/file/d/1Df4Qdfeperpqgs-1X_B0h_neDecWgazR/view?usp=sharing",
+  "sha256": "f62424c4688df506bf1965234155653d6af60c4b1bedcc2f9757c2921306baa3",
+  "size": 107335182,
   "published": "2026-12-22",
   "notes": [
-    "Podcast và Hàng loạt V2: Muse 2 quay 2-3 cảnh trong một lệnh, giữ mặt và giọng đều hơn giữa các cảnh",
-    "Cài đặt > Nhân vật: chọn được file giọng tham chiếu cho Muse 2, dùng ở Podcast và Hàng loạt V2 (máy cần cài VieNeu-TTS)",
-    "Tài khoản hết hạn mức video 7 ngày: tự chuyển sang tài khoản khác và báo đúng lý do",
-    "VPN / proxy bị ngắt lúc lấy video: báo lỗi mạng, không còn báo nhầm muse.ai đổi giao diện"
-  ],
-  "pending": {
-    "version": "261222_4",
-    "file": "MuseVideoStudio_261222_4.exe",
-    "sha256": "f62424c4688df506bf1965234155653d6af60c4b1bedcc2f9757c2921306baa3",
-    "size": 107335182,
-    "built": "2026-12-22 23:36"
-  }
+    "Trend Mâm Ngũ Quả: tải ảnh mâm của bạn thì AI nhận diện món trong ảnh, video chỉ đặt đúng các món đó (không tự thêm nải chuối)",
+    "Mâm AI vẽ: thêm lựa chọn Có chuối / Không chuối",
+    "Mâm Ngũ Quả: các bản video nằm cùng hàng, bấm «Đã lưu …» để mở thư mục và chọn sẵn file",
+    "Sửa lỗi nút mở thư mục phim mở nhầm sang Documents khi đường dẫn có dấu cách"
+  ]
 }
