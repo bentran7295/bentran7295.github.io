@@ -1,20 +1,15 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261222_1",
-  "file": "MuseVideoStudio_261222_1.exe",
-  "url": "https://drive.google.com/file/d/1FX9sd-USNgsS4pWsJkoiUkYInBqmIGUy/view?usp=sharing",
-  "sha256": "1ab0085015326774b409a8157d6003ca03da5070176ab10f0d003d29dc6572e0",
-  "size": 107318034,
+  "version": "261222_3",
+  "file": "MuseVideoStudio_261222_3.exe",
+  "url": "https://drive.google.com/file/d/1nc8oAKCFrIHOr0sbuLKTYUBS0IB114vN/view?usp=sharing",
+  "sha256": "93e4adfd4d7341b669e36e7e6160cd51429a6caeb23c733ca7a4f20d82a08774",
+  "size": 107330844,
   "published": "2026-12-22",
   "notes": [
-    "Sửa lỗi bấm «Đăng nhập» / «Mở Chrome» của tài khoản Google Flow mà cửa sổ Chrome nằm ngoài màn hình, chỉ thấy một mép bên trái",
-    "Cửa sổ Chrome của Flow tự thu vừa màn hình nhỏ và tự hiện lên trước khi đăng nhập / thêm tài khoản"
-  ],
-  "pending": {
-    "version": "261222_3",
-    "file": "MuseVideoStudio_261222_3.exe",
-    "sha256": "93e4adfd4d7341b669e36e7e6160cd51429a6caeb23c733ca7a4f20d82a08774",
-    "size": 107330844,
-    "built": "2026-12-22 19:14"
-  }
+    "Podcast và Hàng loạt V2: Muse 2 quay 2-3 cảnh trong một lệnh, giữ mặt và giọng đều hơn giữa các cảnh",
+    "Cài đặt > Nhân vật: chọn được file giọng tham chiếu cho Muse 2, dùng ở Podcast và Hàng loạt V2 (máy cần cài VieNeu-TTS)",
+    "Tài khoản hết hạn mức video 7 ngày: tự chuyển sang tài khoản khác và báo đúng lý do",
+    "VPN / proxy bị ngắt lúc lấy video: báo lỗi mạng, không còn báo nhầm muse.ai đổi giao diện"
+  ]
 }
