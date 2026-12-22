@@ -9,5 +9,12 @@
   "notes": [
     "Sửa lỗi bấm «Đăng nhập» / «Mở Chrome» của tài khoản Google Flow mà cửa sổ Chrome nằm ngoài màn hình, chỉ thấy một mép bên trái",
     "Cửa sổ Chrome của Flow tự thu vừa màn hình nhỏ và tự hiện lên trước khi đăng nhập / thêm tài khoản"
-  ]
+  ],
+  "pending": {
+    "version": "261222_2",
+    "file": "MuseVideoStudio_261222_2.exe",
+    "sha256": "f68605df4749d2639282072eb54f8c41ac68336b52bf4512e0805011c058203a",
+    "size": 107325406,
+    "built": "2026-12-22 18:31"
+  }
 }
