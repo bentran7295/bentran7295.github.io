@@ -11,5 +11,12 @@
     "Cài đặt > Nhân vật: chọn được file giọng tham chiếu cho Muse 2, dùng ở Podcast và Hàng loạt V2 (máy cần cài VieNeu-TTS)",
     "Tài khoản hết hạn mức video 7 ngày: tự chuyển sang tài khoản khác và báo đúng lý do",
     "VPN / proxy bị ngắt lúc lấy video: báo lỗi mạng, không còn báo nhầm muse.ai đổi giao diện"
-  ]
+  ],
+  "pending": {
+    "version": "261222_4",
+    "file": "MuseVideoStudio_261222_4.exe",
+    "sha256": "f62424c4688df506bf1965234155653d6af60c4b1bedcc2f9757c2921306baa3",
+    "size": 107335182,
+    "built": "2026-12-22 23:36"
+  }
 }
