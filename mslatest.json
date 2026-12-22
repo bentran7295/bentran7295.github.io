@@ -1,22 +1,14 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261222_4",
-  "file": "MuseVideoStudio_261222_4.exe",
-  "url": "https://drive.google.com/file/d/1Df4Qdfeperpqgs-1X_B0h_neDecWgazR/view?usp=sharing",
-  "sha256": "f62424c4688df506bf1965234155653d6af60c4b1bedcc2f9757c2921306baa3",
-  "size": 107335182,
-  "published": "2026-12-22",
+  "version": "261223_1",
+  "file": "MuseVideoStudio_261223_1.exe",
+  "url": "https://drive.google.com/file/d/1MrGLPyqnmE1zSXetqqYEyrHYhvE5zVeh/view?usp=sharing",
+  "sha256": "0d4791618cb9c792a88228ec976878eee2d6af314a4155650f0765999d02d271",
+  "size": 107346587,
+  "published": "2026-12-23",
   "notes": [
-    "Trend Mâm Ngũ Quả: tải ảnh mâm của bạn thì AI nhận diện món trong ảnh, video chỉ đặt đúng các món đó (không tự thêm nải chuối)",
-    "Mâm AI vẽ: thêm lựa chọn Có chuối / Không chuối",
-    "Mâm Ngũ Quả: các bản video nằm cùng hàng, bấm «Đã lưu …» để mở thư mục và chọn sẵn file",
-    "Sửa lỗi nút mở thư mục phim mở nhầm sang Documents khi đường dẫn có dấu cách"
-  ],
-  "pending": {
-    "version": "261223_1",
-    "file": "MuseVideoStudio_261223_1.exe",
-    "sha256": "0d4791618cb9c792a88228ec976878eee2d6af314a4155650f0765999d02d271",
-    "size": 107346587,
-    "built": "2026-12-23 00:20"
-  }
+    "Trend: thẻ mới «Cắm hoa ngày Tết» — đưa ảnh bình không hoặc ảnh bình đã cắm hoa, app làm video đôi tay cắm hoa",
+    "Cắm hoa: chọn video 10 hoặc 30 giây, 1 / 2 / 3 / 5 clip; đủ 2 ảnh đầu và cuối thì làm video luôn, không vẽ ảnh",
+    "Tài khoản Muse: hướng dẫn nhập tài khoản gọn vào dòng «Mỗi tài khoản 1 dòng ⓘ», rê chuột để xem"
+  ]
 }
