@@ -1,21 +1,13 @@
 {
   "app": "MuseVideoStudio",
-  "version": "261221_2",
-  "file": "MuseVideoStudio_261221_2.exe",
-  "url": "https://drive.google.com/file/d/1Psanh34X1a_XXs8xV1IoXrP7_fSsdnxe/view?usp=sharing",
-  "sha256": "94155f9222ddc9a9f0359e692cf68019f953dc4145f5300d91bd2fe14232c776",
-  "size": 107314514,
-  "published": "2026-12-21",
+  "version": "261222_1",
+  "file": "MuseVideoStudio_261222_1.exe",
+  "url": "https://drive.google.com/file/d/1FX9sd-USNgsS4pWsJkoiUkYInBqmIGUy/view?usp=sharing",
+  "sha256": "1ab0085015326774b409a8157d6003ca03da5070176ab10f0d003d29dc6572e0",
+  "size": 107318034,
+  "published": "2026-12-22",
   "notes": [
-    "Trend: thẻ mới «Video nấu ăn bán hàng» — AI gợi ý món viral từ sản phẩm, POV nấu ăn, cảnh cuối KOC review",
-    "Video nấu ăn: chọn nhân vật trong Cài đặt làm KOC; tải nhiều ảnh nguyên liệu / bước làm / thành phẩm; 1–6 cảnh, 4–10 giây mỗi cảnh",
-    "Tab Trend: Storyboard POV lên đầu danh sách"
-  ],
-  "pending": {
-    "version": "261222_1",
-    "file": "MuseVideoStudio_261222_1.exe",
-    "sha256": "1ab0085015326774b409a8157d6003ca03da5070176ab10f0d003d29dc6572e0",
-    "size": 107318034,
-    "built": "2026-12-22 17:12"
-  }
+    "Sửa lỗi bấm «Đăng nhập» / «Mở Chrome» của tài khoản Google Flow mà cửa sổ Chrome nằm ngoài màn hình, chỉ thấy một mép bên trái",
+    "Cửa sổ Chrome của Flow tự thu vừa màn hình nhỏ và tự hiện lên trước khi đăng nhập / thêm tài khoản"
+  ]
 }
