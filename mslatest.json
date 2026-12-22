@@ -11,10 +11,10 @@
     "Cửa sổ Chrome của Flow tự thu vừa màn hình nhỏ và tự hiện lên trước khi đăng nhập / thêm tài khoản"
   ],
   "pending": {
-    "version": "261222_2",
-    "file": "MuseVideoStudio_261222_2.exe",
-    "sha256": "f68605df4749d2639282072eb54f8c41ac68336b52bf4512e0805011c058203a",
-    "size": 107325406,
-    "built": "2026-12-22 18:31"
+    "version": "261222_3",
+    "file": "MuseVideoStudio_261222_3.exe",
+    "sha256": "93e4adfd4d7341b669e36e7e6160cd51429a6caeb23c733ca7a4f20d82a08774",
+    "size": 107330844,
+    "built": "2026-12-22 19:14"
   }
 }
